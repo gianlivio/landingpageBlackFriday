@@ -557,9 +557,13 @@ main {
   padding: 10px 0 0;
 }
 .reparti-intro .container {
-  max-width: 1100px;   /* allineato alle altre card (bf-prep/faq/newsletter) */
+  max-width: var(--content-max);
   margin: 0 auto;
   padding: 0 10px;
+}
+.reparti-intro .section-title {
+  text-align: left;   /* forziamo a sinistra */
+  margin-left: 0;     /* niente rientri strani */
 }
 .section-title {
   font-size: 22px;
@@ -1100,6 +1104,8 @@ main {
   color: var(--color-onaccent);
   padding: 10px 15px;
   text-align: center;
+  max-width: var(--content-max);
+  margin: 0 auto;
 }
 
 .cta-banner__content {
@@ -1107,8 +1113,7 @@ main {
   flex-direction: column;
   align-items: center;
   gap: 20px;
-  max-width: 900px;
-  margin: 0 auto;
+
 }
 
 .cta-banner__title {

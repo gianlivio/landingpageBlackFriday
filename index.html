@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
 
   <title>Black Friday 2025 Punto Luce | Offerte e sconti su materiale elettrico e termoidraulico</title>
   <meta name="description" content="Scopri le offerte del Black Friday 2025 di Punto Luce: sconti su materiale elettrico, illuminazione e termoidraulica. Approfitta delle promozioni esclusive!">
@@ -40,7 +43,8 @@
   </script>
 
   <!-- Fonts / CSS (identici alla home) -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap">
+  
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -72,31 +76,36 @@
                 </div>
             </div>
             <div class="header__bar-language">
-                <div class="language-selector" id="languageSelector">
-                    <img src="./img/flags/it.png" alt="" class="language-flag" id="currentFlag">
+                <!-- Trigger -->
+                <button class="language-selector" id="languageSelector"
+                        type="button" aria-haspopup="true" aria-expanded="false"
+                        aria-controls="languageDropdown">
+                    <img src="./img/flags/it.png" alt="IT" class="language-flag" id="currentFlag">
                     <span data-i18n="language">Italiano</span>
                     <span class="material-symbols-outlined" style="font-size: 18px;">expand_more</span>
-                </div>
-                <div class="language-dropdown" id="languageDropdown">
+                </button>
+
+                <!-- Dropdown -->
+                <div class="language-dropdown" id="languageDropdown" aria-hidden="true">
                     <a class="language-option" href="https://shop.puntoluce.net/" data-lang="it">
-                        <img src="./img/flags/it.png" alt="IT" class="language-flag">
-                        <span>Italiano</span>
+                    <img src="./img/flags/it.png" alt="IT" class="language-flag">
+                    <span>Italiano</span>
                     </a>
                     <a class="language-option" href="https://shop.puntoluce.net/en" data-lang="en">
-                        <img src="./img/flags/en.png" alt="EN" class="language-flag">
-                        <span>English</span>
+                    <img src="./img/flags/en.png" alt="EN" class="language-flag">
+                    <span>English</span>
                     </a>
                     <a class="language-option" href="https://shop.puntoluce.net/es" data-lang="es">
-                        <img src="./img/flags/es.png" alt="ES" class="language-flag">
-                        <span>Español</span>
+                    <img src="./img/flags/es.png" alt="ES" class="language-flag">
+                    <span>Español</span>
                     </a>
                     <a class="language-option" href="https://shop.puntoluce.net/fr" data-lang="fr">
-                        <img src="./img/flags/fr.png" alt="FR" class="language-flag">
-                        <span>Français</span>
+                    <img src="./img/flags/fr.png" alt="FR" class="language-flag">
+                    <span>Français</span>
                     </a>
                 </div>
-
             </div>
+
         </div>
     </div>
     
@@ -118,7 +127,8 @@
         <div class="header__buttons">
             <!-- Menu Account con dropdown -->
             <div class="header__account">
-                <button class="header__account-button" data-design-open="account">
+                <button class="header__account-button" data-design-open="account" aria-expanded="false" aria-controls="account">
+
                     <span class="material-symbols-outlined">account_circle</span>
                     <span data-i18n="account">Account</span>
                 </button>
@@ -233,7 +243,7 @@
                 </a>
                 
                 <a href="https://shop.puntoluce.net/Termoidraulica" class="reparto-box">
-                    <img src="./img/reparto2.webp" alt="Sezione perTermoidraulica"  width="1472" height="832" loading="lazy" decoding="async">
+                    <img src="./img/reparto2.webp" alt="Sezione per Termoidraulica"  width="1472" height="832" loading="lazy" decoding="async">
                     <div class="reparto-overlay">
                         <h3 class="reparto-title">Termoidraulica</h3>
                     </div>
